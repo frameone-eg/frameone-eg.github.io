@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة المثال للجلدية والليزر — نموذج تجريبي</title>
+<meta name="description" content="نموذج تجريبي لموقع عيادة على صفحة واحدة: الخدمات، صور، مواعيد العمل، العنوان، وزر حجز على واتساب.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="stylesheet" href="fonts.css">
+<style>
+  :root{
+    --paper:#f7f4ee;
+    --card:#fffdf8;
+    --ink:#241f1c;
+    --ink-2:#6d625a;
+    --line:rgba(36,31,28,.1);
+    --accent:#0f6b5c;
+    --accent-soft:#e7f0ec;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Cairo',system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{max-width:560px;margin:0 auto;padding:0 0 40px}
+  .flag{
+    background:var(--ink);
+    color:#f4efe7;
+    font-size:12.5px;
+    line-height:1.5;
+    text-align:center;
+    padding:8px 14px;
+  }
+  .wrap{padding:0 20px}
+  header.cl{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:22px 0 18px;
+  }
+  .mark{
+    flex:0 0 auto;
+    width:44px;height:44px;
+    border-radius:14px;
+    background:var(--accent);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-size:20px;font-weight:700;
+    line-height:1;
+  }
+  h1{margin:0;font-size:22px;line-height:1.3;font-weight:700}
+  .tag{margin:2px 0 0;font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+  .hero{
+    display:block;width:100%;
+    height:210px;
+    object-fit:cover;
+    object-position:center 30%;
+    border-radius:18px;
+    background:#e6e0d6;
+  }
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin:16px 0 0;
+    background:var(--accent);
+    color:#fff;
+    text-decoration:none;
+    font-size:16.5px;
+    font-weight:600;
+    padding:14px 18px;
+    border-radius:14px;
+  }
+  .cta small{font-size:12.5px;font-weight:400;opacity:.85}
+  section{margin-top:30px}
+  h2{
+    margin:0 0 12px;
+    font-size:17px;
+    line-height:1.4;
+    font-weight:700;
+  }
+  .svc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .svc li{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:12px 14px;
+    font-size:15px;
+    line-height:1.6;
+    display:flex;align-items:center;gap:10px;
+  }
+  .svc li::before{
+    content:"";
+    flex:0 0 auto;
+    width:7px;height:7px;border-radius:50%;
+    background:var(--accent);
+  }
+  .wide{
+    display:block;width:100%;height:170px;object-fit:cover;
+    border-radius:14px;background:#e6e0d6;
+  }
+  .info{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:6px 14px;
+  }
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{
+    display:flex;justify-content:space-between;gap:12px;
+    padding:10px 0;
+    font-size:14.5px;
+  }
+  .hours li + li{border-top:1px solid var(--line)}
+  .hours .closed{color:var(--ink-2)}
+  .addr{margin:0;padding:12px 0;font-size:14.5px;line-height:1.7}
+  .addr span{display:block;color:var(--ink-2);font-size:13px}
+  .note{
+    margin-top:26px;
+    border:1px dashed rgba(36,31,28,.22);
+    border-radius:14px;
+    padding:12px 14px;
+    font-size:13px;
+    line-height:1.7;
+    color:var(--ink-2);
+    background:#fbf8f2;
+  }
+  footer{
+    margin-top:22px;
+    padding-top:16px;
+    border-top:1px solid var(--line);
+    font-size:12.5px;
+    line-height:1.7;
+    color:var(--ink-2);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+  footer b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="flag">نموذج تجريبي &middot; اسم العيادة والبيانات في هذه الصفحة خيالية</div>
+  <div class="wrap">
+    <header class="cl">
+      <span class="mark">م</span>
+      <div>
+        <h1>عيادة المثال للجلدية والليزر</h1>
+        <p class="tag">جلدية، ليزر، وعناية بالبشرة</p>
+      </div>
+    </header>
+
+    <img class="hero" src="photo-1.jpg" alt="جلسة ليزر داخل العيادة">
+
+    <a class="cta" href="https://wa.me/201000000000">احجز على واتساب</a>
+
+    <section>
+      <h2>الخدمات</h2>
+      <ul class="svc">
+        <li>جلسات ليزر لإزالة الشعر</li>
+        <li>تنظيف وترطيب البشرة</li>
+        <li>علاج حب الشباب وآثاره</li>
+        <li>استشارة جلدية</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>من العيادة</h2>
+      <img class="wide" src="photo-2.jpg" alt="جلسة ليزر داخل العيادة">
+    </section>
+
+    <section>
+      <h2>مواعيد العمل</h2>
+      <div class="info">
+        <ul class="hours">
+          <li><span>السبت &ndash; الخميس</span><span>10 ص &ndash; 8 م</span></li>
+          <li><span>الجمعة</span><span class="closed">مغلق</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>العنوان</h2>
+      <div class="info">
+        <p class="addr">شارع المثال، مدينة نصر، القاهرة<span>بيانات العنوان خيالية في هذا النموذج</span></p>
+      </div>
+    </section>
+
+    <p class="note">هذه الصفحة نموذج لعرض شكل الموقع فقط: العيادة والاسم والمواعيد والعنوان غير حقيقية، والصور من نماذج فيديو سابقة.</p>
+
+    <footer>
+      <span>نموذج تجريبي &mdash; ليس موقع عميل</span>
+      <span>تصميم <b>Frame One</b></span>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
