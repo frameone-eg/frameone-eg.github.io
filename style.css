@@ -5179,7 +5179,7 @@ body {
 /* Clinic website offer block */
 .pf-offer .file-group-heading,
 .pf-offer-heading {
-  font-size: 28px;
+  font-size: 30px;
   line-height: 1.12;
   letter-spacing: -0.02em;
 }
@@ -5191,8 +5191,8 @@ body {
 }
 .pf-offer-lede {
   margin: 0;
-  font-size: 17px;
-  line-height: 27px;
+  font-size: 18px;
+  line-height: 28px;
   color: var(--ds-ink);
   text-wrap: pretty;
 }
@@ -5204,7 +5204,7 @@ body {
 }
 .pf-phone-frame {
   width: 100%;
-  max-width: 190px;
+  max-width: 200px;
   padding: 7px;
   border-radius: 30px;
   background: #1c1a19;
@@ -5219,7 +5219,7 @@ body {
 }
 .pf-phone-caption {
   margin: 0;
-  max-width: 190px;
+  max-width: 200px;
   font-size: 12.5px;
   line-height: 19px;
   color: var(--ds-ink-2);
