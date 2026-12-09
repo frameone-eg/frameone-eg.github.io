@@ -5204,7 +5204,7 @@ body {
 }
 .pf-phone-frame {
   width: 100%;
-  max-width: 232px;
+  max-width: 200px;
   padding: 7px;
   border-radius: 30px;
   background: #1c1a19;
@@ -5219,7 +5219,7 @@ body {
 }
 .pf-phone-caption {
   margin: 0;
-  max-width: 232px;
+  max-width: 200px;
   font-size: 13px;
   line-height: 20px;
   color: var(--ds-ink-2);
@@ -5231,6 +5231,10 @@ body {
   .pf-offer-grid {
     grid-template-columns: minmax(0, 1fr) 232px;
     gap: 32px;
+  }
+  .pf-phone-frame,
+  .pf-phone-caption {
+    max-width: 232px;
   }
   .pf-offer-lede {
     font-size: 20px;
